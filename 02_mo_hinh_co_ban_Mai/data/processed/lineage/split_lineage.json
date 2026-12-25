@@ -1,0 +1,47 @@
+{
+  "presentations": {
+    "train": [
+      "2013B"
+    ],
+    "validation_calibration": [
+      "2013J"
+    ],
+    "test": [
+      "2014B",
+      "2014J"
+    ]
+  },
+  "overlap_id_student": 0,
+  "purged_from_val_cal": 114,
+  "purged_from_test": 1457,
+  "splits": {
+    "train": {
+      "rows": 4118,
+      "unique_students": 4116,
+      "pos": 788,
+      "neg": 3330,
+      "sha256": "e066e8eec6d97a84a5e1809d2e59e23155a486bac7ff38e63c5949397bde5a16"
+    },
+    "validation": {
+      "rows": 3782,
+      "unique_students": 3781,
+      "pos": 550,
+      "neg": 3232,
+      "sha256": "43fbc56d05911d1533f02d004c8b0e616c90c234fdeae55597aeeb3a3af25853"
+    },
+    "calibration": {
+      "rows": 3783,
+      "unique_students": 3780,
+      "pos": 627,
+      "neg": 3156,
+      "sha256": "041f84fa273a9c9cadb78cf95574293b6c0cffe85048ce46b8ef9c9f0ae625ff"
+    },
+    "test": {
+      "rows": 14261,
+      "unique_students": 13149,
+      "pos": 2562,
+      "neg": 11699,
+      "sha256": "dce9ef0b36e4709d79fbfcfd8fa2acfabcfdb4aef91d2cd3e1012fe6041425ed"
+    }
+  }
+}

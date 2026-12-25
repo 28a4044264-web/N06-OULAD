@@ -1,0 +1,8 @@
+{
+  "cutoff_t": 28,
+  "max_event_day_observed": 28,
+  "test_student_overlap_zero": true,
+  "test_event_day_t_kept_t_plus_1_dropped": true,
+  "test_withdrawn_by_t_removed": true,
+  "test_forbidden_field_blocker_triggered": true
+}

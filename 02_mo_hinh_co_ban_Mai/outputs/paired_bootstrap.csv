@@ -1,0 +1,2 @@
+n_valid_boot,dropped_single_class,delta_ap_mean,delta_ap_ci95_low,delta_ap_ci95_high,model_ap_mean,ref_ap_mean,comparison
+2000,0,0.021144527639447772,0.013774075891831165,0.029010594643023285,0.20082183637949996,0.17967730874005225,logreg_vs_prevalence
