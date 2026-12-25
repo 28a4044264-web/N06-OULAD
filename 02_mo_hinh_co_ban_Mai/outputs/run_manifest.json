@@ -1,0 +1,66 @@
+{
+  "protocol": "H01_OULAD",
+  "cutoff_t": 28,
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "git_head_before_pack": null,
+  "notes": {
+    "hgt_conv_status": "pytorch_only_smoke_fallback_due_to_torch_jit_script",
+    "test_policy": "single_locked_evaluation_with_student_paired_bootstrap"
+  },
+  "artifacts": {
+    "requirements.lock.txt": {
+      "exists": true,
+      "sha256": "1b85bdb16a4f4217405d5d3a1b91fd8f02956f28f745c7ccdbae52364b322bba"
+    },
+    "data/processed/lineage/split_lineage.json": {
+      "exists": true,
+      "sha256": "9d3117e0d5965c93f2088af030aca73b86b1a8b5326183739f3d450e8749ce10"
+    },
+    "data/processed/lineage/leakage_tests.json": {
+      "exists": true,
+      "sha256": "a948cd48076825bfe7eedaba27d717b4f65358ba908b080e6abbd92ae497224b"
+    },
+    "outputs/baseline_selection.json": {
+      "exists": true,
+      "sha256": "ada0410eb5c53b3303ee14247e7f122ae339f102fbb2b177ee6d4acb9a8711a0"
+    },
+    "outputs/baseline_runs.csv": {
+      "exists": true,
+      "sha256": "00e78ad064542c35fd3c8ead5183c9eb149e3e3943748fd9300563012cc9d164"
+    },
+    "outputs/hgt_gru_smoke_cpu.json": {
+      "exists": true,
+      "sha256": "5dff31b42dad62eb0f8467354b2cb06953a7e053ee51c08f399c749602245dab"
+    },
+    "outputs/ablations.csv": {
+      "exists": true,
+      "sha256": "5073ddbf64a954667f4225a8595822d0ef9c9cd0337e453f6d57061ac416a3c7"
+    },
+    "outputs/calibration.json": {
+      "exists": true,
+      "sha256": "b6674a77df8fa3b74dce519a9dba40c0871704a95e12b710ab5c5b7393fa65b6"
+    },
+    "outputs/paired_bootstrap.csv": {
+      "exists": true,
+      "sha256": "36562a6188f22f4c698f379cc26a913ae67ee44a59cd23d436e5a2a7eb3f99bb"
+    },
+    "outputs/alerts.csv": {
+      "exists": true,
+      "sha256": "347f51ee6c37cb74f0c900eab4e927e6f1b65f4ce4e4adfc3e04833cf33b6edb"
+    },
+    "outputs/model_runs.csv": {
+      "exists": true,
+      "sha256": "e0a13b1b9dff58c37f6f25065f1163c713d70c403cc9e4a0c4ffe252b086b63c"
+    },
+    "outputs/predictions.parquet": {
+      "exists": true,
+      "sha256": "082fc312e2c250fe8f4690de41e48405b7f1954e0090a4f26eb6ae0ddbacc188"
+    }
+  }
+}

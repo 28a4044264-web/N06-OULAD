@@ -1,0 +1,26 @@
+{
+  "cutoff_t": 28,
+  "seeds_protocol": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "permutation_gate_train": {
+    "perm_ap": 0.20305782617963802,
+    "prior_ap": 0.1913550267119961
+  },
+  "frozen_best_flat": {
+    "family": "logreg",
+    "config": "C=1.0",
+    "val_ap": 0.160962177345992,
+    "val_brier": 0.13428279667419596
+  },
+  "frozen_best_seq": {
+    "family": "gru_seq",
+    "config": "d=32_lr=0.0003",
+    "val_ap": 0.16778548291993736,
+    "val_brier": 0.22883232889055602
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "mode": "pytorch_only_smoke_fallback",
+  "hgt_conv_status": "skipped_due_to_torch_jit_script_conflict",
+  "device": "cpu",
+  "seeds_protocol": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "full_shape": [
+    16
+  ],
+  "isolated_finite": true,
+  "inductive_shape": [
+    6
+  ],
+  "latency_ms": 12.38,
+  "peak_ram_mb": 0.03
+}

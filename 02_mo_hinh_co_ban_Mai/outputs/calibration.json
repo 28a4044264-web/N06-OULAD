@@ -1,0 +1,8 @@
+{
+  "cutoff_t": 28,
+  "calibration_brier_logreg": 0.1429467717935919,
+  "test_ap_prevalence": 0.17965079587686697,
+  "test_brier_prevalence": 0.14751337643711723,
+  "test_ap_logreg": 0.2004387063512901,
+  "test_brier_logreg": 0.15136816578421008
+}
